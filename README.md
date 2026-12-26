@@ -33,6 +33,16 @@ Selesai. Skill-nya ada di semua chat-mu, termasuk di HP. Kalau Claude bilang tid
 Pakai skill di https://github.com/fxrnands/kisalora-animation lalu bantu aku membuat short animasi.
 ```
 
+## Codex
+
+Versi Codex tersedia di [`.agents/skills/animasi-2-5d`](.agents/skills/animasi-2-5d/SKILL.md). Buka repo ini sebagai workspace Codex dan gunakan `$animasi-2-5d`. Untuk memasangnya secara global, salin folder `.agents/skills/animasi-2-5d` ke `~/.codex/skills/`, lalu buka sesi baru.
+
+Versi ini memakai mesin dan aset yang sama. Pemeriksaan dependensi tidak memasang paket secara otomatis. Node.js 18+, browser berbasis Chromium, FFmpeg, serta paket Python NumPy, OpenCV, dan Pillow diperlukan. Gunakan virtual environment untuk paket Python.
+
+### Catatan keamanan
+
+Audit statis belum menemukan indikasi malware yang jelas. `scripts/dengar.py` masih dapat memasang paket ke Python sistem dan mengunduh model eksternal. Hindari skrip tersebut sampai diperbaiki. Server render lokal belum memiliki autentikasi dan batas ukuran permintaan. Beberapa skrip menonaktifkan sandbox browser. Jalankan hanya dengan proyek tepercaya dan hentikan renderer setelah selesai. Periksa isi ZIP proyek sebelum membagikannya karena berkas pribadi dapat ikut terkemas.
+
 ## Pakai
 
 Buka chat baru, lalu tulis:

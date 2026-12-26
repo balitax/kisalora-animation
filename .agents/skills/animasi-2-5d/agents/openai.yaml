@@ -1,0 +1,4 @@
+interface:
+  display_name: "Animasi 2.5D Kisalora"
+  short_description: "Buat short kartun 2.5D dengan storyboard dan render video."
+  default_prompt: "Buatkan short animasi 2.5D dengan tokoh orisinal."
